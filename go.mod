@@ -9,8 +9,8 @@ require (
 	github.com/onsi/ginkgo/v2 v2.34.0
 	github.com/onsi/gomega v1.44.0
 	github.com/openmcp-project/cluster-provider-gardener/api v0.16.6
-	github.com/openmcp-project/controller-utils v0.34.0
-	github.com/openmcp-project/controller-utils/api v0.34.0
+	github.com/openmcp-project/controller-utils v0.35.0
+	github.com/openmcp-project/controller-utils/api v0.35.0
 	github.com/openmcp-project/openmcp-operator/api v1.4.5
 	github.com/openmcp-project/openmcp-operator/lib v1.4.5
 	github.com/openmcp-project/platform-service-gardener-ipam/api v0.4.5
@@ -87,7 +87,7 @@ require (
 	github.com/prometheus/common v0.72.1 // indirect
 	github.com/prometheus/procfs v0.22.0 // indirect
 	github.com/redis/go-redis/v9 v9.22.0 // indirect
-	github.com/spf13/pflag v1.0.10 // indirect
+	github.com/spf13/pflag v1.1.0 // indirect
 	github.com/x448/float16 v0.8.4 // indirect
 	github.com/xdg-go/pbkdf2 v1.0.0 // indirect
 	github.com/xdg-go/scram v1.2.0 // indirect
