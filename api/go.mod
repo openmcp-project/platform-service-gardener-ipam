@@ -5,7 +5,7 @@ go 1.27.3
 require (
 	github.com/openmcp-project/cluster-provider-gardener/api v0.16.6
 	github.com/openmcp-project/controller-utils v0.35.0
-	github.com/openmcp-project/openmcp-operator/api v1.4.5
+	github.com/openmcp-project/openmcp-operator/api v1.4.6
 	k8s.io/apiextensions-apiserver v0.37.3
 	k8s.io/apimachinery v0.37.3
 	k8s.io/client-go v0.37.3
